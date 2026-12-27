@@ -1,0 +1,5 @@
+baseURL = ""
+languageCode = "en-us"
+title = "KLIO Design System"
+[params]
+  logo = "/images/klio-logo.svg"

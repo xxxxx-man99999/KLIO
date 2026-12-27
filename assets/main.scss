@@ -1,0 +1,102 @@
+@import
+  'vars',
+  'layout',
+  'visuals',
+  'components',
+  'state';
+
+body {
+	color: var(--text) !important;
+  font-family: $font;
+	font-size: 1rem;
+  background-color: var(--body) !important;
+}
+
+body:after{
+ display: none;
+ content: url("../images/klio-logo.svg") url("../images/klio-logo.svg");
+}
+
+a {
+  text-decoration: none !important;
+  color: var(--link) !important;
+}
+
+a:hover {
+    color: var(--link-hover) !important;
+  }
+
+:root {
+    --primary: #7b2d9e;
+    --secondary: #501b66;
+    --body: #{$white};
+    --text: #{$gray-900};
+    --link: #7b2d9e;
+    --link-hover: #64227f;
+    --logo: url("../images/klio-logo.svg");
+    --logo-bg: #{$white};
+    --header-svg: url("../images/klio-mark.svg");
+    --header-text: #{$gray-950};
+    --sidebar-bg: #{$gray-100};
+    --sidebar-inner-bg: #{$gray-50};
+    --sidebar-text: #{$gray-800};
+    --navbar-bg: #7b2d9e;
+    --snippet-bg: #{$gray-200};
+    --hover: #{$black};
+    --border: #{$gray-300};
+    --card-bg: #{$gray-100};
+    --bg-hover: #{$gray-200};
+    --navtop-color: #{$white};
+    --navtop-hover: #{$black};
+    --muted: #6c757d;
+    --box: #{$gray-200};
+    --box-bg: transparent;
+    --box-buttons-bg: transparent;
+    --default-bg: #{$gray-200};
+    --default-hover: #{$gray-300};
+    --default-pressed: #{$gray-500};
+    --default-disabled: #{$gray-200};
+    --alert-generic: #{$gray-100};
+    --alert-success: #{$lime-200};
+    --alert-warning: #{$orange-200};
+    --alert-warning-text: #{$gray-950};
+    --alert-warning-icon: #{$orange-800};
+    --alert-tip: #{$blue-100};
+}
+
+.dark {
+    --primary: #{$night-200};
+    --secondary: #{$night-300};
+    --body: #{$night-900};
+    --text: #{$white};
+    --link: #{$white};
+    --link-hover: #{$gray-200};
+    --logo: url("../images/klio-logo.svg");
+    --logo-bg: #{$night-900};
+    --header-svg: url("../images/klio-mark.svg");
+    --header-text: #{$gray-950};
+    --sidebar-bg: #{$night-800};
+    --sidebar-inner-bg: #{$night-700};
+    --sidebar-text: #{$gray-100};
+    --navbar-bg: #{$night-800};
+    --snippet-bg: #{$gray-200};
+    --hover: #{$gray-200};
+    --border: #{$night-600};
+    --card-bg: #{$night-800};
+    --bg-hover: #{$night-900};
+    --navtop-color: #{$white};
+    --navtop-hover: #{$gray-600};
+    --muted: #{$white};
+    --box: #{$night-700};
+    --box-bg: #{$night-800};
+    --default-bg: rgba(255, 255, 255, 0.1);
+    --default-hover: rgba(255, 255, 255, 0.05);
+    --default-pressed: rgba(0, 0, 0, 0.2);
+    --default-disabled: rgba(255, 255, 255, 0.025);
+    --alert-generic: #{$night-700};
+    --alert-success: #{$lime-700};
+    --alert-warning: #{$orange-800};
+    --alert-warning-text: #{$orange-50};
+    --alert-warning-icon: #{$orange-200};
+    --alert-tip: #{$blue-800};
+}

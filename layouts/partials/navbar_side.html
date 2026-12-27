@@ -1,0 +1,66 @@
+<div class="sidebar">
+<a href="/"><div class="navbar-wide-logo"></div></a>
+    <ul class="col-sm-16 col-xs-12 p-0 list-group pt-0">
+
+          <a href="/getting-started/" class="sidebar__link__darkGray">
+              <li class="list-group-item rb-main-sidebar"><i class="material-icons">navigation</i> Getting Started</li>
+              {{ range .Params.sidebar_start }}
+                {{ range . }}
+                  <a href="#{{ (lower .) | anchorize }}"><li class="list-group-item rb-sidebar inner-sidebar">
+                    {{ . }}
+                  </li></a>
+                {{ end }}
+              {{ end }}
+          </a>
+
+          <a href="/brand/" class="sidebar__link__darkGray">
+              <li class="list-group-item rb-main-sidebar"><i class="material-icons">star</i> Brand</li>
+              {{ range .Params.sidebar_brand }}
+                {{ range . }}
+                  <a href="#{{ (lower .) | anchorize }}"><li class="list-group-item rb-sidebar inner-sidebar">
+                    {{ . }}
+                  </li></a>
+                {{ end }}
+              {{ end }}
+          </a>
+
+          <a href="/design/" class="sidebar__link__darkGray">
+              <li class="list-group-item rb-main-sidebar"><i class="material-icons">create</i> Design</li>
+              {{ range .Params.sidebar_design }}
+                {{ range . }}
+                  <a href="#{{ (lower .) | anchorize }}"><li class="list-group-item rb-sidebar inner-sidebar">
+                    {{ . }}
+                  </li></a>
+                {{ end }}
+              {{ end }}
+          </a>
+
+          <a href="/components/" class="sidebar__link__darkGray">
+              <li class="list-group-item rb-main-sidebar"><i class="material-icons">layers</i> Components</li>
+              {{ range .Params.sidebar_components }}
+                {{ range . }}
+                  <a href="#{{ (lower .) | anchorize }}"><li class="list-group-item rb-sidebar inner-sidebar">
+                    {{ . }}
+                  </li></a>
+                {{ end }}
+              {{ end }}
+          </a>
+
+          <!--
+          <a href="/writing/" class="sidebar__link__darkGray">
+              <li class="list-group-item rb-main-sidebar"><i class="material-icons">text_format</i> Writing</li>
+              {{ range .Params.sidebar_writing }}
+                {{ range . }}
+                  <a href="#{{ (lower .) | anchorize }}"><li class="list-group-item rb-sidebar inner-sidebar">
+                    {{ . }}
+                  </li></a>
+                {{ end }}
+              {{ end }}
+          </a>
+          -->
+
+          <a class="sidebar__link__darkGray stick-bottom">
+              <li class="list-group-item rb-main-sidebar" id="themer" onclick="dark();"><i class="material-icons">brightness_2</i> Dark Theme</li>
+          </a>
+    </ul>
+  </div>

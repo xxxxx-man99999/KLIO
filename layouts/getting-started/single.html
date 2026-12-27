@@ -1,0 +1,32 @@
+{{ define "main" }}
+<div class="row" style="height: 100%">
+      <div class="col-md-3 col-sm-4 col-xs-4 p-0">
+          <div class="row" style="height: 100%">
+              <div class="col-md-6 col-sm-6 col-xs-6 p-0 display-md">
+                  {{ partial "navbar_side.html" . }}
+              </div>
+            </div>
+          </div>
+    <div class="col-md-8 col-xs-12 col-sm-12 pt-5 pb-5">
+        <main role="main" class="content-scroll p-0" data-spy="scroll"
+              data-target="#components-nav" data-offset="0">
+            <div class="row">
+                <div class="col-12 pb-5">
+                    <div class="page-header mb-4">
+                        <h3>Getting started</h3>
+                        <p>We are making Briar usable for everyone.</p>
+                    </div>
+                    <p>The Briar style guide is based on <a class="underline" href="https://getbootstrap.com/" target="_blank" rel="noopener" title="Bootstrap">Bootstrap</a>, an open-source toolkit for developing with HTML, CSS, and JS. We are currently on <a class="underline" href="https://getbootstrap.com/docs/4.1/getting-started/introduction/" target="_blank" rel="noopener" title="Bootstrap Introduction">v4.1.0</a>.
+                    </p>
+                    <p>To improve the Briar style guide, you can clone the repo and modify the content.</p>
+                    <p>Bootstrap contains a few JavaScript libraries for extra interaction with the DOM. We use these libraries but do not add extra JavaScript, so that only few elements are affected if you disable JavaScript.</p>
+                    <p>This style guide has been built using <a class="underline" target="_blank" rel="noopener" title="Hugo" href="https://gohugo.io/">Hugo</a>. Hugo is one of the most popular open-source static site generators. You can build this yourself by <a class="underline" target="_blank" rel="noopener" title="Hugo installation" href="https://gohugo.io/getting-started/installing/"> installing Hugo</a>.</p>
+
+                    {{ partial "getting-started/reuse-in-a-project.html" . }}
+                    {{ partial "getting-started/contribute.html" . }}
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+{{ end }}

@@ -1,33 +1,24 @@
 # KLIO Design System
 
-A rebranded, community-oriented design system based on the Briar Styleguide structure. KLIO uses a vibrant purple-to-golden-yellow identity, rounded forms, and clear accessible components.
+A vibrant, component-led design system for KLIO, built on the structure of the Briar Styleguide and rebranded with KLIO's purple-to-golden-yellow visual identity.
 
-## Brand
-
-- Purple: `#7B2D9E`
-- Gold: `#FCD72E`
+## Brand palette
+- KLIO Purple: `#7B2D9E`
+- Deep Purple: `#501B66`
+- KLIO Gold: `#FCD72E`
 - White: `#FFFFFF`
 
-## Stack
-
-- Hugo (extended recommended)
+## Technology
+- Hugo (Extended recommended)
 - Bootstrap 4.1
 - SCSS
 
 ## Run locally
-
-Install Hugo Extended, then:
-
 ```bash
 git clone https://github.com/xxxxx-man99999/KLIO.git
 cd KLIO
 hugo server
 ```
 
-Open the local URL printed by Hugo.
-
 ## Attribution
-
-This project adapts the structure and components of [Briar Styleguide](https://github.com/uradotdesign/briar-styleguide), licensed under MIT. Original copyright and license terms are retained in `LICENSE`.
-
-KLIO branding and visual assets are original adaptations for this project.
+This project adapts the structure and components of [Briar Styleguide](https://github.com/uradotdesign/briar-styleguide), licensed under MIT. The original `LICENSE` is retained. KLIO branding and design adaptations are maintained in this repository.

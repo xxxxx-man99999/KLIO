@@ -1,0 +1,23 @@
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Site.Title}}</title>
+  <link rel="shortcut icon" type="image/png" href='/images/klio-mark.svg'/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel = 'canonical' href = '{{ .Permalink }}'>
+  {{- $options := (dict "targetPath" "main.css" "outputStyle" "expanded" "enableSourceMap" "true") -}}
+  {{- $styles := resources.Get "/main.scss" | resources.ToCSS $options }}
+  <link rel = 'stylesheet' href = '{{ $styles.Permalink }}' integrity = '{{ $styles.Data.Integrity }}'>
+  <link rel="stylesheet" href='/css/bootstrap.min.css'>
+  <link rel="stylesheet" href='/css/material-icons.css'>
+  <link rel="stylesheet" href='/css/all.min.css'>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <noscript>
+    <style type="text/css">
+        .code-snippet {display:block;}
+        .code-snippet-2 {display:block;}
+        .snippets,.slider-round,.switch,.toggle,.stick-bottom {display:none;}
+    </style>
+</noscript>
+</head>
