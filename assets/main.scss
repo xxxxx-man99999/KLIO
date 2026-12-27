@@ -35,8 +35,8 @@ a:hover {
     --link-hover: #64227f;
     --logo: url("../images/klio-logo.svg");
     --logo-bg: #{$white};
-    --header-svg: url("../images/klio-mark.svg");
-    --header-text: #{$gray-950};
+    --header-svg: none;
+    --header-text: #{$white};
     --sidebar-bg: #{$gray-100};
     --sidebar-inner-bg: #{$gray-50};
     --sidebar-text: #{$gray-800};

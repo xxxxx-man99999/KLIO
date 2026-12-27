@@ -101,7 +101,7 @@ h6 {
 }
 
 .hero-header .h3 {
-  color: var(--header-text);
+  color: #ffffff;
 }
 
 .hero-header .h4 {
@@ -122,7 +122,7 @@ h6 {
 .hero-header {
   text-align: center;
   height: 320px;
-  background: var(--header-svg);
+  background: linear-gradient(145deg, #7B2D9E 0%, #A34AA0 44%, #FCD72E 100%);
   background-repeat: repeat;
   background-position: center;
 }
